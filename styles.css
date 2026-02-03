@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #385d96, #6610f2);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin-bottom: 10px;
+}
+
+.header h1 {
+  margin: 10px 0 0;
+}
+
+.header p {
+  opacity: 0.9;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  animation: fadeIn 0.6s ease;
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #4e48ad;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills span {
+  background: #e9f0ff;
+  color: #4f5599;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+footer {
+  text-align: center;
+  color: white;
+  opacity: 0.8;
+  margin-top: 30px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.contact-link {
+  display: inline-block;
+  background: #e9f0ff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  color: #0d6efd;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.contact-link:hover {
+  background: #0d6efd;
+  color: white;
+}
